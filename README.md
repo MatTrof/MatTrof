@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @MatTrof
-- 👀 I’m interested in Godot and Godot and Godot and Godot and Godot and Godot and Godot and Godot and Godot and Godot and Godot and Godot and Godot and Godot and Godot and Godot and Godot and Godot and Godot and Godot and Godot and Godot and Godot and Godot and Godot and Godot and Godot and Godot and Godot and Godot and Godot and Godot and Godot and Godot and Godot and Godot and Godot and Godot and Godot and Godot and Godot and Godot and Godot and Godot and Godot and Godot and Godot and Godot and Godot and Godot and Godot and Godot and Godot and Godot and Godot and Godot and Godot and Godot programming
-- 🌱 I’m currently learning godot 3d
-- 💞️ I’m looking to collaborate on no one lol
+- 👀 I’m interested in Literally anything
+- 🌱 I’m currently learning microcontrollers
+- 💞️ I’m looking to collaborate with no one lol
 - 📫 Discord: mangotangle
 - 😄 Pronouns: he/him 
 - ⚡ Fun fact: i ate the fun fact
