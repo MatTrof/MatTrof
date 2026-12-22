@@ -2,7 +2,6 @@
 - 👀 I’m interested in Literally anything
 - 🌱 I’m currently learning microcontrollers
 - 💞️ I’m looking to collaborate with no one lol
-- 📫 Discord: mangotangle
 - 😄 Pronouns: he/him 
 - ⚡ Fun fact: i ate the fun fact
 - 🧨 tnt
